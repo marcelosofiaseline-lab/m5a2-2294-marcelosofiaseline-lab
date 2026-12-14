@@ -1,0 +1,8 @@
+name: m5a2
+description: ADET M5A2 Kilig Archetypes.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: '>=3.11.5 <4.0.0'
+dev_dependencies:
+  test: ^1.33.0
